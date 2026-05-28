@@ -1,1 +1,2 @@
 # Mamut-wen
+git init
